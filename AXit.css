@@ -30,7 +30,7 @@ h1 {
     font-size: 42px;
 
     span {
-        color: #d58300;
+        color: #c87b00;
         font-weight: 100;
     }
 }
@@ -99,7 +99,7 @@ h1 {
         letter-spacing: 1px;
         font-weight: 700;
         span{
-            color: #d58300;
+            color: #c87b00;
         }
     }
     form{
@@ -124,5 +124,7 @@ input{
     width: 100%;
     margin-left: 0;
     height: 20%;
-    background-color: #d58300;
+    background-color: #c87b00;
+    color: #fff;
+    
 }
